@@ -37,4 +37,4 @@ It is recommended though that you use the following convention:
 The output is JSON. 
 
 ## Specification
-* [Notes](Notes-api)
+* [Notes](Notes-2.0)
