@@ -1,4 +1,6 @@
-The **Notes app 0.2** offers a RESTful API
+The app offers a RESTful API
+
+#DRAFT
 
 ## Authentication & Basics
 Because REST is stateless you have to send user and password each time you access the API. Therefore running ownCloud **with SSL is highly recommended** otherwise **everyone in your network can log your credentials**.
@@ -9,7 +11,7 @@ The base URL for all calls is:
 
 All defined routes in the Specification are appended to this url. To access all notes for instance use this url:
 
-    https://user:password@yournextcloud.com/index.php/apps/notes/api/v2.0/notes
+    https://user:password@yournextcloud.com/index.php/apps/ownnotes/api/v2.0/notes
 
 ## Input
 In general the input parameters can be in the URL or request body, the App Framework doesnt differentiate between them.
