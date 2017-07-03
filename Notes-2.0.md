@@ -13,6 +13,7 @@
         "modified": 1376753464,
         "title": "New note"
         "content": "New note\n and something more",
+        "shared_with": []
     }, // etc
 ]
 ```
@@ -33,6 +34,7 @@
     "modified": 1376753464,
     "title": "New note"
     "content": "New note\n and something more",
+    "shared_with": []
 }
 ```
 
@@ -55,12 +57,13 @@ Creates a new note and returns the note. The title is generated from the first l
     "id": 76,
     "content": "",
     "modified": 1376753464,
-    "title": ""
+    "title": "",
+    "shared_with": []
 }
 ```
 
 ## Update a note
-Updates a note with the id noteId. Always update your app with the returned title because the title can be renamed if there are collisions on the server. The title is generated from the first line of the content. If no content is passed, a translated string **New note** will be returned as title
+Updates a note with the id noteId. Always update your app with the returned title because the title can be renamed if there are collisions on the server. 
 
 * **Status**: Draft
 * **Method**: PUT
@@ -68,6 +71,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
 * **Parameters**: 
 ```js
 {
+    "title": "Note title"
     "content": "New content",
 }
 ```
