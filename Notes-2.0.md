@@ -4,7 +4,7 @@
 * **Method**: GET
 * **Route**: /notes
 * **Parameters**: 
-  * None
+  * group -> Filter notes by group name
 * **Returns**:
 ```js
 [
@@ -13,7 +13,9 @@
         "modified": 1376753464,
         "title": "New note"
         "content": "New note\n and something more",
-        "shared_with": []
+        "shared_with": [],
+        "group": "Group 1"
+
     }, // etc
 ]
 ```
@@ -34,7 +36,8 @@
     "modified": 1376753464,
     "title": "New note"
     "content": "New note\n and something more",
-    "shared_with": []
+    "shared_with": [],
+    "group": "Group 1"
 }
 ```
 
@@ -73,6 +76,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
 {
     "title": "Note title"
     "content": "New content",
+    "group": "Group 1"
 }
 ```
 * **Return codes**:
