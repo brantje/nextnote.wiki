@@ -55,7 +55,7 @@ Creates a new note and returns the note. The title is generated from the first l
 {
     "title": "New note",
     "content": "New note\n and something more",
-    "group": "Group 1
+    "group": "Group 1"
 }
 ```
 * **Returns**:
