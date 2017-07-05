@@ -109,4 +109,9 @@ Deletes a note with the id noteId
 * **Parameters**: none
 * **Return codes**:
  * **HTTP 404**: If the note does not exist
-* **Returns**: nothing
+* **Returns**: 
+```js
+{
+    "success": true
+}
+```
