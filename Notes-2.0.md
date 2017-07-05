@@ -10,6 +10,7 @@
 [
     {
         "id": 76,
+        "created": 1376752464,
         "modified": 1376753464,
         "title": "New note"
         "content": "New note\n and something more",
@@ -32,12 +33,13 @@
 * **Returns**:
 ```js
 {
-    "id": 76,
-    "modified": 1376753464,
-    "title": "New note"
-    "content": "New note\n and something more",
-    "shared_with": [],
-    "group": "Group 1"
+        "id": 76,
+        "created": 1376752464,
+        "modified": 1376753464,
+        "title": "New note"
+        "content": "New note\n and something more",
+        "shared_with": [],
+        "group": "Group 1"
 }
 ```
 
@@ -51,17 +53,21 @@ Creates a new note and returns the note. The title is generated from the first l
 * **Parameters**: 
 ```js
 {
-    "content": "New content"
+    "title": "New note",
+    "content": "New note\n and something more",
+    "group": "Group 1
 }
 ```
 * **Returns**:
 ```js
 {
     "id": 76,
-    "content": "",
+    "created": 1376752464,
     "modified": 1376753464,
-    "title": "",
-    "shared_with": []
+    "title": "New note"
+    "content": "New note\n and something more",
+    "shared_with": [],
+    "group": "Group 1"
 }
 ```
 
@@ -87,6 +93,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
     "id": 76,
     "content": "New content",
     "modified": 1376753464,
+    "group": "Group 1",
     "title": "New title"
 }
 ```
