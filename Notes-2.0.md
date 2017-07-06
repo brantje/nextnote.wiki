@@ -106,6 +106,27 @@ Updates a note with the id noteId. Always update your app with the returned titl
 
 
 
+## Delete a note but keep the entity in db
+Deletes a note with the id noteId
+
+* **Status**: Draft
+* **Method**: PUT
+* **Route**: /notes/{noteId}
+* **Parameters**: 
+```js
+{
+   "deleted": 1
+}
+```
+* **Return codes**:
+ * **HTTP 404**: If the note does not exist
+* **Returns**: 
+```js
+{
+    "success": true
+}
+```
+
 ## Delete a note
 Deletes a note with the id noteId
 
