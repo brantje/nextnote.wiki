@@ -128,7 +128,8 @@ Deletes a note with the id noteId
 ```
 
 ## Delete a note
-Deletes a note with the id noteId
+Deletes a note with the id noteId.
+Entity will be removed from database.
 
 * **Status**: Draft
 * **Method**: DELETE
