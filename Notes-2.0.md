@@ -30,7 +30,7 @@
 * **Method**: GET
 * **Route**: /notes/{noteId}
 * **Parameters**: 
-  * **exclude** (since 0.6): fields which should be excluded, seperated with a comma e.g.: **?exclude=content,title**
+  * None
 * **Return codes**:
  * **HTTP 404**: If the note does not exist
 * **Returns**:
