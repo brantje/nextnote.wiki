@@ -5,6 +5,7 @@
 * **Route**: /notes
 * **Parameters**: 
   * group -> Filter notes by group name
+  * deleted -> 1 to get deleted, 0 or omit to show normal notes.
 * **Returns**:
 ```js
 [
