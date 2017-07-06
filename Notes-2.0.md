@@ -16,7 +16,9 @@
         "title": "New note"
         "content": "New note\n and something more",
         "shared_with": [],
-        "group": "Group 1"
+        "group": "Group 1",
+        "deleted": 0
+
 
     }, // etc
 ]
@@ -40,7 +42,8 @@
         "title": "New note"
         "content": "New note\n and something more",
         "shared_with": [],
-        "group": "Group 1"
+        "group": "Group 1",
+        "deleted": 0
 }
 ```
 
@@ -68,7 +71,8 @@ Creates a new note and returns the note. The title is generated from the first l
     "title": "New note"
     "content": "New note\n and something more",
     "shared_with": [],
-    "group": "Group 1"
+    "group": "Group 1",
+    "deleted": 0
 }
 ```
 
@@ -95,7 +99,8 @@ Updates a note with the id noteId. Always update your app with the returned titl
     "content": "New content",
     "modified": 1376753464,
     "group": "Group 1",
-    "title": "New title"
+    "title": "New title",
+    "deleted": 0
 }
 ```
 
