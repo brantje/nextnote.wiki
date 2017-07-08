@@ -16,6 +16,7 @@
         "title": "New note"
         "content": "New note\n and something more",
         "shared_with": [],
+        "permissions": 31,
         "group": "Group 1",
         "deleted": 0
 
@@ -42,6 +43,7 @@
         "title": "New note"
         "content": "New note\n and something more",
         "shared_with": [],
+        "permissions": 31,
         "group": "Group 1",
         "deleted": 0
 }
@@ -71,6 +73,7 @@ Creates a new note and returns the note. The title is generated from the first l
     "title": "New note"
     "content": "New note\n and something more",
     "shared_with": [],
+    "permissions": 31,
     "group": "Group 1",
     "deleted": 0
 }
@@ -100,6 +103,8 @@ Updates a note with the id noteId. Always update your app with the returned titl
     "modified": 1376753464,
     "group": "Group 1",
     "title": "New title",
+    "permissions": 31,
+    "shared_with: [],
     "deleted": 0
 }
 ```
