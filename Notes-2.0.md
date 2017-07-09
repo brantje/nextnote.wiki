@@ -20,7 +20,7 @@
         "group": "Group 1",
         "owner": {
             "display_name": "brantje",
-            "uid": "sander",
+            "uid": "brantje",
             "avatar": null
         },
         "deleted": 0
@@ -52,7 +52,7 @@
         "group": "Group 1",
         "owner": {
             "display_name": "brantje",
-            "uid": "sander",
+            "uid": "brantje",
             "avatar": null
         },
         "deleted": 0
@@ -89,7 +89,7 @@ Creates a new note and returns the note. The title is generated from the first l
     "group": "Group 1",
     "owner": {
         "display_name": "brantje",
-        "uid": "sander",
+        "uid": "brantje",
         "avatar": null
     },
     "deleted": 0
@@ -123,7 +123,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
     "permissions": 31,
     "owner": {
         "display_name": "brantje",
-        "uid": "sander",
+        "uid": "brantje",
         "avatar": null
     },
     "shared_with: [],
