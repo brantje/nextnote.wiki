@@ -18,6 +18,11 @@
         "shared_with": [],
         "permissions": 31,
         "group": "Group 1",
+        "owner": {
+            "display_name": "brantje",
+            "uid": "sander",
+            "avatar": null
+        },
         "deleted": 0
 
 
@@ -45,6 +50,11 @@
         "shared_with": [],
         "permissions": 31,
         "group": "Group 1",
+        "owner": {
+            "display_name": "brantje",
+            "uid": "sander",
+            "avatar": null
+        },
         "deleted": 0
 }
 ```
@@ -72,9 +82,16 @@ Creates a new note and returns the note. The title is generated from the first l
     "modified": 1376753464,
     "title": "New note"
     "content": "New note\n and something more",
-    "shared_with": [],
+    "shared_with": [
+
+    ],
     "permissions": 31,
     "group": "Group 1",
+    "owner": {
+        "display_name": "brantje",
+        "uid": "sander",
+        "avatar": null
+    },
     "deleted": 0
 }
 ```
@@ -104,6 +121,11 @@ Updates a note with the id noteId. Always update your app with the returned titl
     "group": "Group 1",
     "title": "New title",
     "permissions": 31,
+    "owner": {
+        "display_name": "brantje",
+        "uid": "sander",
+        "avatar": null
+    },
     "shared_with: [],
     "deleted": 0
 }
