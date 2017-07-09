@@ -1,7 +1,7 @@
 ## Share a note
 
 * **Status**: Draft
-* **Method**: GET
+* **Method**: POST
 * **Route**: /sharing/shares
 * **Parameters**:
 * **Returns**:
