@@ -12,7 +12,7 @@
     {
         "id": 76,
         "created": 1376752464,
-        "modified": 1376753464,
+        "mtime": 1376753464, //modified time
         "title": "New note"
         "content": "New note\n and something more",
         "shared_with": [],
@@ -44,7 +44,7 @@
 {
         "id": 76,
         "created": 1376752464,
-        "modified": 1376753464,
+        "mtime": 1376753464, //modified time
         "title": "New note"
         "content": "New note\n and something more",
         "shared_with": [],
@@ -79,7 +79,7 @@ Creates a new note and returns the note. The title is generated from the first l
 {
     "id": 76,
     "created": 1376752464,
-    "modified": 1376753464,
+    "mtime": 1376753464, //modified time
     "title": "New note"
     "content": "New note\n and something more",
     "shared_with": [
@@ -117,7 +117,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
 {
     "id": 76,
     "content": "New content",
-    "modified": 1376753464,
+    "mtime": 1376753464, //modified time
     "group": "Group 1",
     "title": "New title",
     "permissions": 31,
