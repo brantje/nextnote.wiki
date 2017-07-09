@@ -16,3 +16,17 @@
     }
 ]
 ```
+
+
+## Unshare a note
+
+* **Status**: Draft
+* **Method**: DELETE
+* **Route**: /sharing/shares/{noteId}
+* **Parameters**:
+  - shareType
+  - shareWith (uid of the user you want to remove)
+* **Returns**:
+```js
+true
+```
