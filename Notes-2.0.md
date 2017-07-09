@@ -2,8 +2,8 @@
 
 * **Status**: Draft
 * **Method**: GET
-* **Route**: /notes
-* **Parameters**: 
+* **Route**: /note
+* **Parameters**:
   * group -> Filter notes by group name
   * deleted -> 1 to get deleted, 0 or omit to show normal notes.
 * **Returns**:
@@ -34,7 +34,7 @@
 
 * **Status**: Draft
 * **Method**: GET
-* **Route**: /notes/{noteId}
+* **Route**: /note/{noteId}
 * **Parameters**: 
   * None
 * **Return codes**:
@@ -65,7 +65,7 @@ Creates a new note and returns the note. The title is generated from the first l
 
 * **Status**: Draft
 * **Method**: POST
-* **Route**: /notes
+* **Route**: /note
 * **Parameters**: 
 ```js
 {
@@ -101,7 +101,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
 
 * **Status**: Draft
 * **Method**: PUT
-* **Route**: /notes/{noteId}
+* **Route**: /note/{noteId}
 * **Parameters**: 
 ```js
 {
@@ -138,7 +138,7 @@ Deletes a note with the id noteId
 
 * **Status**: Draft
 * **Method**: PUT
-* **Route**: /notes/{noteId}
+* **Route**: /note/{noteId}
 * **Parameters**: 
 ```js
 {
@@ -160,7 +160,7 @@ Entity will be removed from database.
 
 * **Status**: Draft
 * **Method**: DELETE
-* **Route**: /notes/{noteId}
+* **Route**: /note/{noteId}
 * **Parameters**: none
 * **Return codes**:
  * **HTTP 404**: If the note does not exist
