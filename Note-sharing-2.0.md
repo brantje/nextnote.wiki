@@ -1,10 +1,9 @@
 ## Share a note
 
 * **Status**: Draft
-* **Method**: POST
+* **Method**: GET
 * **Route**: /sharing/shares
-* **Parameters**: 
-
+* **Parameters**:
 * **Returns**:
 ```js
 [
