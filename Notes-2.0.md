@@ -126,7 +126,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
         "uid": "brantje",
         "avatar": null
     },
-    "shared_with: [],
+    "shared_with": [],
     "deleted": 0
 }
 ```
