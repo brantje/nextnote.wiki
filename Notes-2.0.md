@@ -4,7 +4,7 @@
 * **Method**: GET
 * **Route**: /note
 * **Parameters**:
-  * group -> Filter notes by group name
+  * notebook_id -> Filter notes by notebook id
   * deleted -> 1 to get deleted, 0 or omit to show normal notes.
 * **Returns**:
 ```js
