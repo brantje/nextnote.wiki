@@ -17,7 +17,7 @@
         "content": "New note\n and something more",
         "shared_with": [],
         "permissions": 31,
-        "group": "Group 1",
+        "notebook": 1,
         "owner": {
             "display_name": "brantje",
             "uid": "brantje",
